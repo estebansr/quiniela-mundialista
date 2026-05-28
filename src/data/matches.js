@@ -1,0 +1,18 @@
+export const MATCHES = [
+  { id: 1,  group: 'A', date: '11 JUN', time: '18:00', stadium: 'Estadio Azteca', home: 'MEX', away: 'KOR', status: 'live',    mh: 1, ma: 1 },
+  { id: 2,  group: 'A', date: '11 JUN', time: '21:00', stadium: 'Estadio Akron',  home: 'CAN', away: 'ECU', status: 'pending', mh: null, ma: null },
+  { id: 3,  group: 'B', date: '12 JUN', time: '15:00', stadium: 'SoFi Stadium',   home: 'ENG', away: 'IRN', status: 'final',   mh: 2, ma: 0 },
+  { id: 4,  group: 'B', date: '12 JUN', time: '18:00', stadium: 'MetLife',        home: 'USA', away: 'WAL', status: 'final',   mh: 1, ma: 1 },
+  { id: 5,  group: 'C', date: '12 JUN', time: '21:00', stadium: 'AT&T Stadium',   home: 'ARG', away: 'KSA', status: 'pending', mh: null, ma: null },
+  { id: 6,  group: 'C', date: '13 JUN', time: '15:00', stadium: 'Lumen Field',    home: 'DEN', away: 'TUN', status: 'pending', mh: null, ma: null },
+  { id: 7,  group: 'D', date: '13 JUN', time: '18:00', stadium: 'Hard Rock',      home: 'FRA', away: 'AUS', status: 'pending', mh: null, ma: null },
+  { id: 8,  group: 'D', date: '13 JUN', time: '21:00', stadium: 'BMO Field',      home: 'MAR', away: 'CRO', status: 'pending', mh: null, ma: null },
+  { id: 9,  group: 'E', date: '14 JUN', time: '15:00', stadium: 'Arrowhead',      home: 'GER', away: 'JPN', status: 'pending', mh: null, ma: null },
+  { id: 10, group: 'E', date: '14 JUN', time: '18:00', stadium: "Levi's",         home: 'ESP', away: 'CRC', status: 'pending', mh: null, ma: null },
+  { id: 11, group: 'F', date: '14 JUN', time: '21:00', stadium: 'NRG Stadium',    home: 'BEL', away: 'CAN', status: 'pending', mh: null, ma: null },
+  { id: 12, group: 'F', date: '15 JUN', time: '15:00', stadium: 'Estadio Akron',  home: 'POR', away: 'GHA', status: 'pending', mh: null, ma: null },
+  { id: 13, group: 'G', date: '15 JUN', time: '18:00', stadium: 'MetLife',        home: 'NED', away: 'SEN', status: 'pending', mh: null, ma: null },
+  { id: 14, group: 'G', date: '15 JUN', time: '21:00', stadium: 'SoFi Stadium',   home: 'URU', away: 'PER', status: 'pending', mh: null, ma: null },
+  { id: 15, group: 'H', date: '16 JUN', time: '15:00', stadium: 'Lumen Field',    home: 'COL', away: 'SUI', status: 'pending', mh: null, ma: null },
+  { id: 16, group: 'H', date: '16 JUN', time: '18:00', stadium: 'Hard Rock',      home: 'BRA', away: 'CHI', status: 'pending', mh: null, ma: null },
+];
